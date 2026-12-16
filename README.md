@@ -45,3 +45,7 @@ fullstack-review/
 - SQL 실습은 [sql.js](https://github.com/sql-js/sql.js)(SQLite)를 CDN에서 불러오므로 인터넷 연결이 필요합니다. MySQL·MariaDB와 문법이 일부 다를 수 있습니다.
 - 학습 진도는 브라우저 localStorage에 저장되어, 다른 브라우저나 기기와 공유되지 않습니다.
 - 예제의 환자·약품·처방 데이터는 연습용 가상 데이터입니다.
+
+---
+
+© 2026 JongSeoIm

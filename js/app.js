@@ -66,7 +66,7 @@ function renderSide(){
    if(g){const [d,t]=cnt(g),op=openG.has(g);h+='<button type="button" class="g" data-g="'+esc(g)+'" aria-expanded="'+op+'"><span class="cv">'+(op?'▾':'▸')+'</span><span class="gt">'+esc(g)+'</span><span class="gc'+(d===t?' ok':'')+'">'+d+'/'+t+'</span></button><div class="gi"'+(op?'':' hidden')+'>'}else h+='<div>'}
   const ok=x.k&&P.done[x.k];
   h+='<a href="#'+x.r+'" class="'+(x.r===r?'on':'')+'"'+(x.r===r?' aria-current="page"':'')+'><span class="ck'+(ok?' ok':'')+'">'+(ok?'✓':'')+'</span><span class="tt">'+esc(x.t).replace(/·/g,'·<wbr>')+'</span></a>'});
- $('#side').innerHTML=h+'</div>';
+ $('#side').innerHTML=h+'</div><p class="cr">© 2026 <a href="https://github.com/JongSeoIm/fullstack-review" target="_blank" rel="noopener">JongSeoIm</a></p>';
 }
 $('#side').addEventListener('click',e=>{const b=e.target.closest('button.g');if(!b)return;const g=b.dataset.g;openG.has(g)?openG.delete(g):openG.add(g);renderSide()});
 $('#tocbtn').onclick=()=>{const s=$('#side'),o=!s.classList.contains('open');s.classList.toggle('open',o);$('#tocbtn').setAttribute('aria-expanded',o)};

@@ -6,10 +6,10 @@
 
 <table align="center">
   <thead>
-    <tr><th>실행 따라가기</th><th>Spring 요청 흐름</th><th>SQL 실습</th></tr>
+    <tr><th width="33%">실행 따라가기</th><th width="33%">Spring 요청 흐름</th><th width="33%">SQL 실습</th></tr>
   </thead>
   <tbody>
-    <tr><td align="center"><img src="docs/images/lesson-trace.png" alt="트랜잭션 레슨의 실행 따라가기 화면"></td><td align="center"><img src="docs/images/spring-flow.png" alt="글 등록 요청 흐름 화면"></td><td align="center"><img src="docs/images/sql.png" alt="SQL 실습 화면"></td></tr>
+    <tr><td width="33%" align="center"><img width="100%" src="docs/images/lesson-trace.png" alt="트랜잭션 레슨의 실행 따라가기 화면"></td><td width="33%" align="center"><img width="100%" src="docs/images/spring-flow.png" alt="글 등록 요청 흐름 화면"></td><td width="33%" align="center"><img width="100%" src="docs/images/sql.png" alt="SQL 실습 화면"></td></tr>
   </tbody>
 </table>
 

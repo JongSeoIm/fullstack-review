@@ -1,3 +1,4 @@
+// Copyright (c) 2026 JongSeoIm. All rights reserved.
 /* SQL 실습: 예제 테이블, 문제, 정답 결과 */
 const SEED=`CREATE TABLE patient(pid INTEGER PRIMARY KEY, name TEXT, birth TEXT, gender TEXT, dept TEXT);
 INSERT INTO patient VALUES (1,'김민수','1958-03-12','M','내과'),(2,'이영희','1972-07-01','F','정형외과'),(3,'박철수','1990-11-23','M','내과'),(4,'최지은','1985-02-14','F','신경과'),(5,'정민호','1966-09-30','M','신경과'),(6,'한서연','2001-05-05','F','내과'),(7,'오태식','1949-12-20','M','정형외과'),(8,'윤아름','1995-08-17','F','피부과');

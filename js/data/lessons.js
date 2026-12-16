@@ -1,3 +1,4 @@
+// Copyright (c) 2026 JongSeoIm. All rights reserved.
 /* 레슨 데이터: Java 기초, 객체지향, 컬렉션·예외, JDBC, MyBatis, Spring 핵심, REST API */
 /* trace 단계에서 바뀐 변수만 적어도 누적된 변수 표를 만들어 주는 도우미 */
 const TR=a=>{let c={};return a.map(s=>{if(s.v||s.d){c=Object.assign({},c,s.v||{});(s.d||[]).forEach(k=>delete c[k]);return {l:s.l,o:s.o,n:s.n,v:Object.assign({},c)}}return {l:s.l,o:s.o,n:s.n}})};

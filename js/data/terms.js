@@ -1,3 +1,4 @@
+// Copyright (c) 2026 JongSeoIm. All rights reserved.
 /* 용어 정리 */
 const G=[
 {g:'Java 기초',items:[

@@ -2,6 +2,8 @@
 
 풀스택 자바(Spring) 과정에서 배운 코드를 바탕으로 만든 복습용 코드 연습 웹페이지입니다.
 
+**바로 보기:** https://jongseoim.github.io/fullstack-review/
+
 <table align="center">
   <thead>
     <tr><th>실행 따라가기</th><th>Spring 요청 흐름</th><th>SQL 실습</th></tr>
@@ -21,7 +23,7 @@
 
 ## 실행
 
-`index.html`을 브라우저로 열면 됩니다. 별도 설치나 서버가 필요 없습니다.
+위 링크로 바로 열거나, 저장소를 내려받아 `index.html`을 브라우저로 열면 됩니다. 별도 설치나 서버가 필요 없습니다.
 
 ## 파일 구조
 

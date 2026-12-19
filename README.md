@@ -1,15 +1,25 @@
 # fullstack-review
 
-풀스택 자바(Spring) 과정에서 배운 코드를 바탕으로 만든 복습용 코드 연습 웹페이지입니다.
+> 풀스택 자바(Spring) 과정에서 배운 코드를 바탕으로 만든 복습용 코드 연습 웹페이지
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111" alt="JavaScript">
+  <img src="https://img.shields.io/badge/sql.js-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="sql.js">
+</p>
+
+- 진행 기간: 2026.12
+- 참여 인원: 1명(개인 프로젝트)
 
 **바로 보기:** https://lahmless.github.io/fullstack-review/
 
 <table align="center">
   <thead>
-    <tr><th width="33%">실행 따라가기</th><th width="33%">Spring 요청 흐름</th><th width="33%">SQL 실습</th></tr>
+    <tr><th width="400">실행 따라가기</th><th width="400">Spring 요청 흐름</th><th width="400">SQL 실습</th></tr>
   </thead>
   <tbody>
-    <tr><td width="33%" align="center"><img width="100%" src="docs/images/lesson-trace.png" alt="트랜잭션 레슨의 실행 따라가기 화면"></td><td width="33%" align="center"><img width="100%" src="docs/images/spring-flow.png" alt="글 등록 요청 흐름 화면"></td><td width="33%" align="center"><img width="100%" src="docs/images/sql.png" alt="SQL 실습 화면"></td></tr>
+    <tr><td align="center"><img width="100%" src="docs/images/lesson-trace.png" alt="트랜잭션 레슨의 실행 따라가기 화면"></td><td align="center"><img width="100%" src="docs/images/spring-flow.png" alt="글 등록 요청 흐름 화면"></td><td align="center"><img width="100%" src="docs/images/sql.png" alt="SQL 실습 화면"></td></tr>
   </tbody>
 </table>
 
@@ -42,7 +52,7 @@ fullstack-review/
 
 ## 제한 사항
 
-- SQL 실습은 [sql.js](https://github.com/sql-js/sql.js)(SQLite)를 CDN에서 불러오므로 인터넷 연결이 필요합니다. MySQL·MariaDB와 문법이 일부 다를 수 있습니다.
+- SQL 실습은 [sql.js](https://github.com/sql-js/sql.js)(SQLite)를 CDN에서 불러오므로 인터넷 연결이 필요합니다.
 - 학습 진도는 브라우저 localStorage에 저장되어, 다른 브라우저나 기기와 공유되지 않습니다.
 - 예제의 환자·약품·처방 데이터는 연습용 가상 데이터입니다.
 

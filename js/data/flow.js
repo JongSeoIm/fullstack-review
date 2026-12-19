@@ -1,4 +1,4 @@
-// Copyright (c) 2026 JongSeoIm. All rights reserved.
+// Copyright (c) 2026 Jong Seo Im. All rights reserved.
 /* Spring 요청 흐름: 게시판 글 목록 조회·글 등록 */
 const F={
  browser:{t:'브라우저',role:'사용자 화면',lang:null},

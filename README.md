@@ -2,7 +2,7 @@
 
 풀스택 자바(Spring) 과정에서 배운 코드를 바탕으로 만든 복습용 코드 연습 웹페이지입니다.
 
-**바로 보기:** https://jongseoim.github.io/fullstack-review/
+**바로 보기:** https://lahmless.github.io/fullstack-review/
 
 <table align="center">
   <thead>
@@ -48,4 +48,4 @@ fullstack-review/
 
 ---
 
-© 2026 JongSeoIm. All rights reserved. 자세한 내용은 [LICENSE](LICENSE)를 참고하세요.
+© 2026 Jong Seo Im. All rights reserved. 자세한 내용은 [LICENSE](LICENSE)를 참고하세요.

@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 JongSeoIm. All rights reserved. */
+/* Copyright (c) 2026 Jong Seo Im. All rights reserved. */
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0d1117);--side:light-dark(#f6f7f9,#11161d);--card:light-dark(#fff,#161b22);--text:light-dark(#121212,#e6edf3);--muted:light-dark(#5f6672,#8b949e);--line:light-dark(#e3e6ea,#262c35);--acc:light-dark(#2e6f8e,#6cb6d6);--accbg:light-dark(#e3ecf0,#13263a);--ok:light-dark(#1a7f37,#3fb950);--okbg:light-dark(#e6f4ea,#0f2a19);--bad:light-dark(#e3120b,#ff7b72);--badbg:light-dark(#fdecea,#33171a);--codebg:light-dark(#f6f8fa,#0b0f14);--hi:light-dark(#fff3bf,#3b3212);--hib:light-dark(#d4a72c,#d29922);--sel:light-dark(#ddf0fa,#12324a);--mono:"JetBrains Mono",Consolas,"D2Coding",monospace;--codeh:420px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
